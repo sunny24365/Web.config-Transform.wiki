@@ -18,6 +18,20 @@ This is an add-on to Visual Studio that lets you transform all projects with web
 
 ### Transformation Options
 
+Go to Tools -> Options -> Web.config Transform -> Transformation Options to control areas to be transformed
+
+   ![Test](https://github.com/sunny24365/Web.config-Transform/blob/master/images/options.jpg)
+
+Transformation can be controlled for three regions: 
+1. Appsettings - True/False
+2. Connection strings - True/False
+3. Endpoints - True/False
+   Excluded Endpoints - comma separated names to be excluded. Two ways to add names:
+   1. Names - Name of endpoint - Exact match
+   2. Addresses - part of URL - Contains match
+
+   ![Test](https://github.com/sunny24365/Web.config-Transform/blob/master/images/settings.jpg)
+  
 
 
 
