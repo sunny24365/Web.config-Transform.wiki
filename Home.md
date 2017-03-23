@@ -4,7 +4,7 @@ This is an add-on to Visual Studio that lets you transform all projects with web
 
 ## Resources
 
-* Installation
+* Installation - Download add-on from [Microsoft gallery](https://marketplace.visualstudio.com/items?itemName=sunny24365.WebconfigTransform)
 
 ## How to use
 
