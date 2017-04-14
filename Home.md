@@ -26,7 +26,7 @@ Transformation can be controlled for three regions:
 1. Appsettings - True/False
 2. Connection strings - True/False
 3. Endpoints - True/False
-   Excluded Endpoints - comma separated names to be excluded. Two ways to add names:
+   Excluded Endpoints - comma separated names to be excluded. Two ways to add exclusions, Seperated by comma(,):
    1. Names - Name of endpoint - Exact match
    2. Addresses - part of URL - Contains match
 
